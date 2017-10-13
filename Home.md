@@ -1,1 +1,1 @@
-Welcome to the boromir-cfh wiki!
+Welcome to the mont-blanc-cfh wiki!
