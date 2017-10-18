@@ -1,58 +1,46 @@
-A commit message consists of a **header**, a **body** and a **footer**, separated by a blank line.
+#Format of the commit message.
 
-Any line of the commit message cannot be longer than **100 characters!** This allows the message to be easier to read on github as well as in various git tools.
-```
-<type>(<scope>): <subject>
-<BLANK LINE>
-<body>
-<BLANK LINE>
-<footer>
-```
-These rules are adopted from [the AngularJS commit convention](https://docs.google.com/document/d/1QrDFcIiPjSLDn3EL15IJygNPiHORgU1_OOAqWjiDU5Y/).
+`<type>(<scope>): <subject>``<BLANK LINE> <body> <BLANK LINE> <footer>`
 
-#### Message Header
-***
-The message header is a single line that contains succinct description of the change containing a **type**, an optional **scope** and a **subject**.
+Any line cannot be longer than a 100 characters, meaning be concise.
 
-#####`<type>`
-This describes the kind of change that this commit is providing.
-* feat (feature)
-* fix (bug fix)
-* docs (documentation)
-* style (formatting, missing semi colons, …)
+**Subject line** `<type>` should be:
+
+* feature
+* bug
+* chore
+* release
 * refactor
-* test (when adding missing tests)
-* chore (maintain)
+* documentation
+* style
+* test
 
-#####`<scope>`
-Scope can be anything specifying place of the commit change. For example **events**, **kafka**, **userModel**, **authorization**, **authentication**, **loginPage**, etc...
+`<scope>` should be something specific to the commit change. For example:
 
-#####`<subject>`
-This is a very short description of the change.
-* use imperative, present tense: “change” not “changed” nor “changes”
-* don't capitalize first letter
-* no dot (.) at the end
+* costume
+* flight
+* fighting-style
+* fan-base
+* logo and so on.
 
-#### Message Body
-***
-* just as in `subject` use imperative, present tense: “change” not “changed” nor “changes”
-* includes motivation for the change and contrasts with previous behavior
+`<subject>` text should:
 
-http://365git.tumblr.com/post/3308646748/writing-git-commit-messages
-http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html
+* use present tense: "save" not "saved" or "saving"
+* not capitalize first letter i.e no "Carry to safety"
+* not end with a dot (.)
 
-#### Message Footer
-***
-Finished, fixed or delivered stories should be listed on a separate line in the footer prefixed with "Finishes", "Fixes" , or "Delivers" keyword like this:
-```
-[(Finishes|Fixes|Delivers) #TRACKER_STORY_ID]
-```
+**Message body (optional)** If a body is to be written, it should:
 
-#### Message Example
-***
-```
-feat(kafka): implement exactly once delivery
-- ensure every event published to kafka is delivered exactly once
-- implement error handling for failed delivery
-[Delivers #130635935]
-```
+* be written in present tense.
+* include reason for change and difference in the previous behaviour
+
+**Message Footer** This should be used for referencing the issues using the following keywords: Start, Delivers, Fixes and Finishes. It should be written as:
+
+`Start #345`
+
+or in a case of multiple issues:
+
+`Finishes #5438233, #5891837, #4988398`
+
+
+
